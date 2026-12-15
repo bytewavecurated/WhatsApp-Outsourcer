@@ -689,6 +689,7 @@ function connectEvents() {
 function render() {
   if (!state.me) return;
   if (state.me.mustChangePassword) {
+    $('who').textContent = state.me.email;
     $('view').replaceChildren(viewPasswordChange());
     return;
   }
